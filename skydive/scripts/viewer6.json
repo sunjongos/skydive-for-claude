@@ -1,0 +1,177 @@
+{
+  "commands": [
+    {
+      "aliases": [
+        "다음",
+        "다음 사진",
+        "다음 장",
+        "다음 이미지",
+        "next tab"
+      ],
+      "id": "next",
+      "step": {
+        "action": "press",
+        "text": "ctrl+tab"
+      }
+    },
+    {
+      "aliases": [
+        "이전",
+        "이전 사진",
+        "이전 장",
+        "앞 사진",
+        "previous tab"
+      ],
+      "id": "previous",
+      "step": {
+        "action": "press",
+        "text": "ctrl+shift+tab"
+      }
+    },
+    {
+      "aliases": [
+        "확대",
+        "크게",
+        "크게 보기",
+        "확대해 줘",
+        "zoom in"
+      ],
+      "id": "zoom_in",
+      "step": {
+        "action": "press",
+        "text": "primary+="
+      }
+    },
+    {
+      "aliases": [
+        "축소",
+        "작게",
+        "작게 보기",
+        "축소해 줘",
+        "zoom out"
+      ],
+      "id": "zoom_out",
+      "step": {
+        "action": "press",
+        "text": "primary+-"
+      }
+    },
+    {
+      "aliases": [
+        "원래 크기",
+        "화면 맞춤",
+        "전체 보기",
+        "처음 크기",
+        "reset zoom"
+      ],
+      "id": "fit",
+      "step": {
+        "action": "press",
+        "text": "primary+0"
+      }
+    },
+    {
+      "aliases": [
+        "맨 위로",
+        "처음으로",
+        "맨 위",
+        "scroll to the top"
+      ],
+      "id": "top",
+      "step": {
+        "action": "press",
+        "text": "ctrl+home"
+      }
+    },
+    {
+      "aliases": [
+        "맨 아래로",
+        "맨 아래",
+        "끝으로",
+        "scroll to the bottom"
+      ],
+      "id": "bottom",
+      "step": {
+        "action": "press",
+        "text": "ctrl+end"
+      }
+    },
+    {
+      "aliases": [
+        "위로",
+        "위로 이동",
+        "위로 올려 줘",
+        "scroll up"
+      ],
+      "id": "up",
+      "step": {
+        "action": "scroll",
+        "dy": -600
+      }
+    },
+    {
+      "aliases": [
+        "아래로",
+        "아래로 이동",
+        "아래로 내려 줘",
+        "scroll down"
+      ],
+      "id": "down",
+      "step": {
+        "action": "scroll",
+        "dy": 600
+      }
+    },
+    {
+      "aliases": [
+        "왼쪽",
+        "왼쪽으로",
+        "press left arrow"
+      ],
+      "id": "left",
+      "step": {
+        "action": "press",
+        "text": "left"
+      }
+    },
+    {
+      "aliases": [
+        "오른쪽",
+        "오른쪽으로",
+        "press right arrow"
+      ],
+      "id": "right",
+      "step": {
+        "action": "press",
+        "text": "right"
+      }
+    },
+    {
+      "aliases": [
+        "첫 사진",
+        "처음 사진",
+        "첫 번째 사진",
+        "tab 1"
+      ],
+      "id": "first_photo",
+      "step": {
+        "action": "press",
+        "text": "primary+1"
+      }
+    },
+    {
+      "aliases": [
+        "마지막 사진",
+        "끝 사진",
+        "맨 끝 사진",
+        "last tab"
+      ],
+      "id": "last_photo",
+      "step": {
+        "action": "press",
+        "text": "primary+9"
+      }
+    }
+  ],
+  "version": 7
+}
