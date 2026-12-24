@@ -1,0 +1,21 @@
+{
+  "name": "monthly-brief",
+  "objective": "비식별 일별 집계표로 월별 실적을 검토한다",
+  "case": 32,
+  "facts": [
+    {
+      "subject": "월별 집계",
+      "relation": "REQUIRES",
+      "object": "날짜별 금액",
+      "source": "내부 예시 규격"
+    }
+  ],
+  "rules": [
+    {
+      "context": "기간별 자료가 누락된 경우",
+      "principle": "잘못된 비교 방지",
+      "action": "증감률을 생략하고 누락 날짜를 표시한다",
+      "source": "예시 규칙"
+    }
+  ]
+}

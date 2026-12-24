@@ -1,0 +1,1 @@
+Skydive 4.0 adapts the Korean workflow index of Harness 100. Copyright 2026 Robin. Apache License 2.0, see LICENSE. Changes: catalog normalization, local routing, evidence gates. No upstream execution scripts included.

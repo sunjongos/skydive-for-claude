@@ -1,0 +1,10 @@
+{
+  "request": "월간 매출 집계",
+  "brief": "brief-example.json",
+  "agent": "agent-example.json",
+  "compare": [
+    "brief-example.json",
+    "agent-example.json"
+  ],
+  "experiment": true
+}
