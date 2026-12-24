@@ -1,0 +1,50 @@
+{
+  "opensky": {
+    "repo": "https://github.com/saadkamal/opensky",
+    "commit": "4c1b65e199a25457c8016cfb10d27100ceb5aba6",
+    "files": {
+      "shortcuts.js": {
+        "origin": "app/shortcuts.js",
+        "sha256": "e531e16582d47fedee28bcecad28c51e671d5f558ae07aecc2ec18bdd914e103"
+      },
+      "LICENSE": {
+        "origin": "LICENSE",
+        "sha256": "0e9f947fde9cfce1a29b679842c7ae8d57f905a95d367957209f173ef9a37814"
+      }
+    }
+  },
+  "freefall": {
+    "repo": "https://github.com/walidboulanouar/freefall",
+    "commit": "67d375713405aab12cea4bc5eadab121d822af71",
+    "files": {
+      "commands.py": {
+        "origin": "src/freefall/commands.py",
+        "sha256": "19f52e66d523cc31f71699fd023be7a0a6465498adb25862936411c8f402cf05"
+      },
+      "act/keys.py": {
+        "origin": "src/freefall/act/keys.py",
+        "sha256": "000618d7111c179ca19c3581a4bfc95c41d9c16388c6b5076b004401dd622f28"
+      },
+      "open_links.py": {
+        "origin": "src/freefall/open_links.py",
+        "sha256": "ba39ceb780d78eed40a78829596b5db8bc4123beb71056871710cbf29feaa87f"
+      },
+      "tlds.py": {
+        "origin": "src/freefall/tlds.py",
+        "sha256": "b861163f7e698ab6ac69ade9faa235e4f36db0359628761e8a1f428e2a0ab2d1"
+      },
+      "draw.py": {
+        "origin": "src/freefall/draw.py",
+        "sha256": "68133155254b27ffe44fab1561bdba4ddf32a8bdbdac7e6e0b488982a0eac6d5"
+      },
+      "safety/killswitch.py": {
+        "origin": "src/freefall/safety/killswitch.py",
+        "sha256": "adc41a273fea448ba63692782bc45564bc68ada2c6c0289fd2d44faa95260aa0"
+      },
+      "LICENSE": {
+        "origin": "LICENSE",
+        "sha256": "88609e5af51d7179633b2f967375596b4d99dc9f3c58d713d3be57b23ba9d9ad"
+      }
+    }
+  }
+}
